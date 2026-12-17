@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DraftDesk — League of Legends draft intelligence</title>
+<meta name="description" content="Opponent draft scouting, Fearless-ready series planning and live win probability for League of Legends coaches. Built on GRID esports data for the Cloud9 x JetBrains Sky's The Limit 2026 hackathon." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Cpath d='M8 22V10l8 7 8-7v12' stroke='%2338bdf8' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+      <rect width="32" height="32" rx="8" fill="#0e1729"/>
+      <path d="M7 23V9l9 8 9-8v14" stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <h1>DraftDesk</h1>
+      <p class="brand-sub">League of Legends pre-match draft intelligence</p>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#scout" data-tab="scout" class="tab is-active">Scout</a>
+    <a href="#draft" data-tab="draft" class="tab">Draft Room</a>
+    <a href="#evidence" data-tab="evidence" class="tab">Evidence</a>
+  </nav>
+  <div class="data-chip" id="dataChip" title="Data coverage from the GRID feed drop">loading…</div>
+</header>
+
+<main id="main">
+  <!-- ───────────────────────── Scout ───────────────────────── -->
+  <section id="view-scout" class="view">
+    <div class="scout-layout">
+      <aside class="panel team-panel">
+        <div class="panel-head">
+          <h2>Teams</h2>
+          <span class="muted" id="teamCount"></span>
+        </div>
+        <input id="teamSearch" class="search" type="search" placeholder="Search team…" aria-label="Search team" />
+        <div id="teamList" class="team-list" role="listbox" aria-label="Teams"></div>
+      </aside>
+
+      <div class="scout-main" id="scoutMain">
+        <div class="empty-state">
+          <h2>Pick an opponent</h2>
+          <p>Every number on the right is built from that team's actual drafts in the GRID drop, with the sample size shown next to it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Draft Room ───────────────────────── -->
+  <section id="view-draft" class="view" hidden>
+    <div class="setupbar panel">
+      <label class="field">
+        <span>Our team</span>
+        <select id="ourTeam"></select>
+      </label>
+      <label class="field">
+        <span>Opponent</span>
+        <select id="oppTeam"></select>
+      </label>
+      <label class="field">
+        <span>Series</span>
+        <select id="seriesFormat">
+          <option value="3">Best of 3</option>
+          <option value="5" selected>Best of 5</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Game</span>
+        <select id="gameNumber"></select>
+      </label>
+      <label class="field">
+        <span>Our side</span>
+        <select id="ourSide">
+          <option value="blue" selected>Blue</option>
+          <option value="red">Red</option>
+        </select>
+      </label>
+      <label class="field checkbox">
+        <input type="checkbox" id="fearlessToggle" checked />
+        <span>Fearless Draft</span>
+      </label>
+      <button id="resetDraft" class="btn ghost" type="button">Reset draft</button>
+    </div>
+
+    <div class="draft-grid">
+      <div class="draft-board panel">
+        <div class="board-head">
+          <div class="team-side" id="usSide"></div>
+          <div class="turn" id="turnLabel">—</div>
+          <div class="team-side right" id="themSide"></div>
+        </div>
+        <div class="draft-columns">
+          <div class="draft-col" id="usCol"></div>
+          <div class="draft-col" id="themCol"></div>
+        </div>
+        <div class="board-foot">
+          <div class="progress"><div class="progress-bar" id="draftProgress"></div></div>
+          <div class="muted" id="draftStepText"></div>
+        </div>
+        <div class="pool-controls">
+          <input id="champSearch" class="search" type="search" placeholder="Search champion…" aria-label="Search champion" />
+          <label class="checkbox small"><input type="checkbox" id="hideUnplayed" /> only champions either team has played</label>
+          <button id="autoOpponent" class="btn" type="button">Auto-draft opponent</button>
+          <button id="endGame" class="btn ghost" type="button">End game →</button>
+        </div>
+        <div id="champGrid" class="champ-grid" role="listbox" aria-label="Champion pool"></div>
+      </div>
+
+      <aside class="draft-rail">
+        <div class="panel winpanel">
+          <div class="panel-head"><h2>Win probability</h2><span class="muted" id="winSource"></span></div>
+          <div class="winbar"><div class="winbar-fill" id="winFill"></div><span id="winText">—</span></div>
+          <div class="win-breakdown" id="winBreakdown"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2 id="recTitle">Ban targets</h2><span class="muted" id="recHint"></span></div>
+          <ol class="rec-list" id="recList"></ol>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Fearless pool</h2><span class="muted" id="poolHint"></span></div>
+          <div id="fearlessPanel" class="fearless"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Series log</h2></div>
+          <div id="seriesLog" class="series-log"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Evidence ───────────────────────── -->
+  <section id="view-evidence" class="view" hidden>
+    <div id="evidenceBody"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Built for <strong>Cloud9 x JetBrains: Sky's The Limit Hackathon 2026</strong> (Category 2 — LoL macro scouting &amp; draft management). Match data © GRID, used under the hackathon data licence and not redistributed: only aggregate rates and model coefficients ship with this site.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
