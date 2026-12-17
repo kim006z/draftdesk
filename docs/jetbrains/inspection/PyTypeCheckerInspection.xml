@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/scouting.py</file>
+  <line>21</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/scouting.py" />
+  <problem_class id="PyTypeCheckerInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Incorrect type</problem_class>
+  <description>__init__ should return None</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>44</offset>
+  <length>4</length>
+</problem>

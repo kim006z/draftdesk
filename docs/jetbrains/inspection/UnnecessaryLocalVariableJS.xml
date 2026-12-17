@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/app.js</file>
+  <line>264</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/app.js" />
+  <problem_class id="UnnecessaryLocalVariableJS" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant local variable</problem_class>
+  <description>&lt;html&gt;Local variable &lt;code&gt;&lt;span style=&quot;color:#458383;&quot;&gt;input&lt;/span&gt;&lt;/code&gt; is redundant&lt;/html&gt;</description>
+  <highlighted_element>input</highlighted_element>
+  <language>JavaScript</language>
+  <offset>12</offset>
+  <length>5</length>
+</problem>

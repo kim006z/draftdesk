@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/export.py</file>
+  <line>16</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/export.py" />
+  <problem_class id="PyUnusedImportsInspection" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused imports</problem_class>
+  <description>Unused import statement &lt;code&gt;fearless&lt;/code&gt;</description>
+  <highlighted_element>fearless</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>8</length>
+</problem>

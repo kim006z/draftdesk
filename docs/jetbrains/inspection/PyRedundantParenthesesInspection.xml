@@ -1,0 +1,37 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/tendencies.py</file>
+  <line>44</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/tendencies.py" />
+  <problem_class id="PyRedundantParenthesesInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Redundant parentheses</problem_class>
+  <description>Remove redundant parentheses</description>
+  <highlighted_element>(0.0, 0.0)</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>144</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyRedundantParenthesesInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Redundant parentheses</problem_class>
+  <description>Remove redundant parentheses</description>
+  <highlighted_element>(first.team_id, &quot;&quot;)</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>19</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>144</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyRedundantParenthesesInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Redundant parentheses</problem_class>
+  <description>Remove redundant parentheses</description>
+  <highlighted_element>(first.team_id, &quot;&quot;)</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>19</length>
+</problem>

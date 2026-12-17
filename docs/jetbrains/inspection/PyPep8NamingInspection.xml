@@ -1,0 +1,58 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/model.py</file>
+  <line>134</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>X</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/model.py</file>
+  <line>152</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Argument name should be lowercase</description>
+  <highlighted_element>X: np.ndarray</highlighted_element>
+  <language>Python</language>
+  <offset>9</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/model.py</file>
+  <line>190</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>X</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>1</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_model.py</file>
+  <line>49</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>X</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_model.py</file>
+  <line>57</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_model.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Variable in function should be lowercase</description>
+  <highlighted_element>X</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>1</length>
+</problem>

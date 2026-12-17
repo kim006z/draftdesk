@@ -1,0 +1,13 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/export.py</file>
+  <line>75</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/export.py" />
+  <problem_class id="PyUnusedLocalInspection" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused local symbols</problem_class>
+  <description>Parameter 'index' value is not used</description>
+  <highlighted_element>index: tendencies.LeagueIndex</highlighted_element>
+  <language>Python</language>
+  <offset>43</offset>
+  <length>29</length>
+</problem>

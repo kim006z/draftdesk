@@ -1,0 +1,22 @@
+# GRID hackathon data is licensed for the hackathon only: never commit it,
+# and never commit derived extracts that contain it.
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+build/
+data-raw/
+*.parquet
+*.sqlite
+*.duckdb
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor noise (keep .idea: it is our JetBrains tooling evidence)
+.DS_Store
+*.swp

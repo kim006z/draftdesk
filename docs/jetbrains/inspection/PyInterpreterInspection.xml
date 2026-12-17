@@ -1,0 +1,181 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/fearless.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/fearless.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Fearless Draft rules, champion-pool bookkeeping and recommendation scoring. League of Legends' F...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>10216</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/cli.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/cli.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Command line entry point: ``python -m draftdesk build --data-dir ...``.&quot;&quot;&quot; from __future__ impor...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>2506</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/scouting.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/scouting.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Rolling scouting: what a coach could know about a team on the day of the match. The static tende...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>4685</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Dataset parsing and tendency aggregation.&quot;&quot;&quot; from __future__ import annotations import json imp...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>11549</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/tendencies.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/tendencies.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Tendency aggregation: what a team takes, what it gives up, and how much it wins. Every number he...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>11545</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/export.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/export.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Build the static JSON the DraftDesk web app reads. Only aggregates leave this step: rates, count...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>8471</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/__main__.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/__main__.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>from .cli import main if __name__ == &quot;__main__&quot;: raise SystemExit(main())</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>79</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/model.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/model.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Draft value: how much a finished draft is worth, on top of team form. Two quantities are modelle...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>13544</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/grid.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/grid.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Reading the GRID League of Legends data drop for Sky's The Limit 2026. The drop is one zstd-comp...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>5261</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_fearless.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_fearless.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;The Fearless Draft engine: rules, pool bookkeeping and recommendation scoring.&quot;&quot;&quot; from __future_...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>7050</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/conftest.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/conftest.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Shared fixtures: synthetic drafts that mirror the real GRID shape.&quot;&quot;&quot; from __future__ import ann...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>3341</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_export.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_export.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Rolling scouting, aggregate export and the CLI.&quot;&quot;&quot; from __future__ import annotations import js...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>8002</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_model.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_model.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;The draft value model: Elo, logistic fit metrics and the forward report.&quot;&quot;&quot; from __future__ impo...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>5177</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Join GRID draft events with the metadata tables into one game-level dataset. The join is intenti...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>5587</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>1</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Join GRID draft events with the metadata tables into one game-level dataset. The join is intenti...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>5587</length>
+</problem>

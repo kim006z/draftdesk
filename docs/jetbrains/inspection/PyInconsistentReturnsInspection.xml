@@ -1,0 +1,59 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/grid.py</file>
+  <line>128</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/grid.py" />
+  <problem_class id="PyInconsistentReturnsInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Inconsistent return statements</problem_class>
+  <description>Missing return statement on some paths</description>
+  <highlighted_element>with index_path.open(newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as handle:</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>61</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/grid.py</file>
+  <line>135</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/grid.py" />
+  <problem_class id="PyInconsistentReturnsInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Inconsistent return statements</problem_class>
+  <description>Missing return statement on some paths</description>
+  <highlighted_element>with (data_dir / &quot;meta&quot; / &quot;games.csv&quot;).open(newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as handle:</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>84</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/grid.py</file>
+  <line>142</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/grid.py" />
+  <problem_class id="PyInconsistentReturnsInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Inconsistent return statements</problem_class>
+  <description>Missing return statement on some paths</description>
+  <highlighted_element>with (data_dir / &quot;meta&quot; / &quot;rosters.csv&quot;).open(newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as handle:</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>86</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>158</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyInconsistentReturnsInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Inconsistent return statements</problem_class>
+  <description>Missing return statement on some paths</description>
+  <highlighted_element>with path.open(encoding=&quot;utf-8&quot;) as handle:</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>43</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>158</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyInconsistentReturnsInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Inconsistent return statements</problem_class>
+  <description>Missing return statement on some paths</description>
+  <highlighted_element>with path.open(encoding=&quot;utf-8&quot;) as handle:</highlighted_element>
+  <language>Python</language>
+  <offset>4</offset>
+  <length>43</length>
+</problem>

@@ -1,0 +1,106 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/fearless.py</file>
+  <line>65</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/fearless.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>SeriesState</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/tendencies.py</file>
+  <line>56</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/tendencies.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>ChampionLine</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/tendencies.py</file>
+  <line>86</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/tendencies.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>TeamProfile</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/tendencies.py</file>
+  <line>117</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/tendencies.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>LeagueIndex</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/model.py</file>
+  <line>81</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/model.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>DraftModel</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/grid.py</file>
+  <line>42</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/grid.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>DraftAction</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/draftdesk/grid.py</file>
+  <line>51</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/grid.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>SeriesResult</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>25</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>Game</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/draftdesk/dataset.py</file>
+  <line>25</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/draftdesk/dataset.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Class has no `__init__` method</problem_class>
+  <description>Class has no __init__ method</description>
+  <highlighted_element>Game</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem>

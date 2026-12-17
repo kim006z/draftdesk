@@ -1,0 +1,169 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>127</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'games' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>games</highlighted_element>
+  <language>Python</language>
+  <offset>33</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>168</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'games' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>games</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>169</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'games' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>games</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>170</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>171</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>172</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>173</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>174</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>283</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'games' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>games</highlighted_element>
+  <language>Python</language>
+  <offset>36</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_dataset.py</file>
+  <line>284</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_dataset.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'games' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>games</highlighted_element>
+  <language>Python</language>
+  <offset>40</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_export.py</file>
+  <line>22</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_export.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>22</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_export.py</file>
+  <line>39</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_export.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>22</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_export.py</file>
+  <line>82</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_export.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'games' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>games</highlighted_element>
+  <language>Python</language>
+  <offset>37</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_model.py</file>
+  <line>22</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_model.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>28</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_model.py</file>
+  <line>147</line>
+  <module>cloud9-draftdesk</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_model.py" />
+  <problem_class id="PyTestUnpassedFixtureInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Fixture is not requested by test functions</problem_class>
+  <description>Fixture 'game' is not requested by test functions or @pytest.mark.usefixtures marker</description>
+  <highlighted_element>game</highlighted_element>
+  <language>Python</language>
+  <offset>46</offset>
+  <length>4</length>
+</problem>
