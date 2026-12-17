@@ -875,7 +875,7 @@ function renderEvidence() {
       h("div", { class: "panel" }, [
         h("div", { class: "panel-head" }, [h("h2", { text: "Forward validation" }), h("span", { class: "muted", text: `${report.split.train_n} train → ${report.split.test_n} test` })]),
         modelTable,
-        h("p", { class: "muted", style: "margin-top:10px", text: `Train ends ${report.split.train_until.slice(0, 10)}; test starts ${report.split.test_from.slice(0, 10)}.` }),
+        h("p", { class: "muted", style: "margin-top:10px", text: `Train: ${report.split.train_n.toLocaleString()} games to ${report.split.train_until.slice(0, 10)} · test: the ${report.split.test_n} games after it.` }),
       ]),
       h("div", { class: "panel" }, [
         h("div", { class: "panel-head" }, [h("h2", { text: "Calibration" }), h("span", { class: "muted", text: "predicted vs actual" })]),

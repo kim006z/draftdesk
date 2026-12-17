@@ -20,3 +20,6 @@ venv/
 # OS / editor noise (keep .idea: it is our JetBrains tooling evidence)
 .DS_Store
 *.swp
+
+# demo media (video is on YouTube, not in the repo)
+media/
