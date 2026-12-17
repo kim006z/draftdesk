@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip numpy pytest zstandard
+      - name: Run the test suite
+        run: python -m pytest -q
+      - name: Check the shipped data is aggregate-only
+        run: |
+          if grep -rl "game_id\|started_at\|series_id" web/data/overview.json web/data/teams; then
+            echo "raw identifiers leaked into web/data"; exit 1
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax check the front end
+        run: node --check web/app.js
