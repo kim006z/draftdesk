@@ -82,6 +82,7 @@ async function boot() {
   }
   state.teams = [...state.overview.teams].sort((a, b) => b.games - a.games || a.name.localeCompare(b.name));
   renderChip();
+  $("#teamSearch").addEventListener("input", renderTeamList);
   renderTeamList();
   initDraftRoom();
   renderEvidence();
